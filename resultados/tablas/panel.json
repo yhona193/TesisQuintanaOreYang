@@ -1,0 +1,27 @@
+{
+ "registros_originales": 691828,
+ "periodo_cero_excluidos": 60979,
+ "duplicados_consolidados": 4,
+ "prom_cero_pct": 22.68,
+ "prom_fuera_escala_pct": 6.93,
+ "marcas_RM": 7868,
+ "panel_registros": 630845,
+ "panel_estudiantes": 105925,
+ "ingresantes_genuinos": 76994,
+ "cohortes": {
+  "2013": 10284,
+  "2014": 8023,
+  "2015": 9580,
+  "2016": 7160,
+  "2017": 6143,
+  "2018": 5113,
+  "2019": 3727,
+  "2020": 1953,
+  "2021": 3849,
+  "2022": 3860,
+  "2023": 4345,
+  "2024": 3991,
+  "2025": 4847,
+  "2026": 4119
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "km_modalidad": {
+  "Presencial": {
+   "n": 28151,
+   "mediana": 8.0
+  },
+  "A distancia": {
+   "n": 9773,
+   "mediana": 4.0
+  },
+  "Semipresencial": {
+   "n": 7373,
+   "mediana": 3.0
+  }
+ },
+ "km_promedio": {
+  "0 a 11": {
+   "n": 5643,
+   "mediana": 1.0
+  },
+  "más de 11 a 13": {
+   "n": 2906,
+   "mediana": 6.0
+  },
+  "más de 13 a 15": {
+   "n": 3890,
+   "mediana": 12.0
+  },
+  "más de 15 a 20": {
+   "n": 21864,
+   "mediana": 15.0
+  }
+ },
+ "cox": {
+  "n": 34303,
+  "concordancia": 0.709,
+  "coef": {
+   "Promedio ponderado inicial": {
+    "hr": 0.9017,
+    "ic_inf": 0.8979,
+    "ic_sup": 0.9055,
+    "p": 0.0
+   },
+   "Tasa de aprobación inicial": {
+    "hr": 0.3695,
+    "ic_inf": 0.3424,
+    "ic_sup": 0.3987,
+    "p": 9.812608923063085e-145
+   },
+   "Asignaturas desaprobadas": {
+    "hr": 1.0337,
+    "ic_inf": 1.0251,
+    "ic_sup": 1.0425,
+    "p": 8.94998137771207e-15
+   },
+   "Reservas de matrícula": {
+    "hr": 0.6855,
+    "ic_inf": 0.6158,
+    "ic_sup": 0.7631,
+    "p": 5.2314221489181095e-12
+   },
+   "Cohorte de ingreso (desde 2013)": {
+    "hr": 1.1513,
+    "ic_inf": 1.1397,
+    "ic_sup": 1.1631,
+    "p": 4.0728439822251826e-163
+   },
+   "Modalidad presencial": {
+    "hr": 0.5686,
+    "ic_inf": 0.5508,
+    "ic_sup": 0.587,
+    "p": 8.351345329858884e-264
+   }
+  }
+ },
+ "schoenfeld": {
+  "Cohorte de ingreso (desde 2013)": {
+   "chi2": 979.46,
+   "p": 5.225445482082169e-215
+  },
+  "Modalidad presencial": {
+   "chi2": 247.01,
+   "p": 1.1634555306099874e-55
+  },
+  "Asignaturas desaprobadas": {
+   "chi2": 24.9,
+   "p": 6.023866248600075e-07
+  },
+  "Promedio ponderado inicial": {
+   "chi2": 726.48,
+   "p": 5.227888591451175e-160
+  },
+  "Reservas de matrícula": {
+   "chi2": 26.47,
+   "p": 2.6781816667868096e-07
+  },
+  "Tasa de aprobación inicial": {
+   "chi2": 187.12,
+   "p": 1.3494649565132391e-42
+  }
+ },
+ "cox_estratificado": {
+  "concordancia": 0.7015,
+  "coef": {
+   "Promedio ponderado inicial": 0.9024,
+   "Tasa de aprobación inicial": 0.3659,
+   "Asignaturas desaprobadas": 1.0334,
+   "Reservas de matrícula": 0.683,
+   "Cohorte de ingreso (desde 2013)": 1.1527
+  }
+ }
+}

@@ -1,0 +1,389 @@
+{
+ "modalidad": {
+  "2013": {
+   "Presencial": 23216,
+   "A distancia": 11641,
+   "Semipresencial": 1,
+   "Total": 34858
+  },
+  "2014": {
+   "Presencial": 22850,
+   "A distancia": 12046,
+   "Semipresencial": 0,
+   "Total": 34896
+  },
+  "2015": {
+   "Presencial": 23084,
+   "A distancia": 8000,
+   "Semipresencial": 5842,
+   "Total": 36926
+  },
+  "2016": {
+   "Presencial": 21995,
+   "A distancia": 2171,
+   "Semipresencial": 10408,
+   "Total": 34574
+  },
+  "2017": {
+   "Presencial": 21761,
+   "A distancia": 996,
+   "Semipresencial": 9172,
+   "Total": 31929
+  },
+  "2018": {
+   "Presencial": 20327,
+   "A distancia": 200,
+   "Semipresencial": 8011,
+   "Total": 28538
+  },
+  "2019": {
+   "Presencial": 18542,
+   "A distancia": 0,
+   "Semipresencial": 6519,
+   "Total": 25061
+  },
+  "2020": {
+   "Presencial": 16395,
+   "A distancia": 0,
+   "Semipresencial": 3143,
+   "Total": 19538
+  },
+  "2021": {
+   "Presencial": 18310,
+   "A distancia": 0,
+   "Semipresencial": 1863,
+   "Total": 20173
+  },
+  "2022": {
+   "Presencial": 18652,
+   "A distancia": 0,
+   "Semipresencial": 109,
+   "Total": 18761
+  },
+  "2023": {
+   "Presencial": 18400,
+   "A distancia": 0,
+   "Semipresencial": 314,
+   "Total": 18714
+  },
+  "2024": {
+   "Presencial": 17620,
+   "A distancia": 0,
+   "Semipresencial": 822,
+   "Total": 18442
+  },
+  "2025": {
+   "Presencial": 18484,
+   "A distancia": 336,
+   "Semipresencial": 1010,
+   "Total": 19830
+  },
+  "2026": {
+   "Presencial": 18086,
+   "A distancia": 726,
+   "Semipresencial": 1081,
+   "Total": 19893
+  }
+ },
+ "descomposicion": {
+  "pico": 2015,
+  "final": 2023,
+  "total": -18212,
+  "presencial": -4684,
+  "no_presencial": -13528,
+  "pct_presencial": 25.7,
+  "pct_no_presencial": 74.3
+ },
+ "sedes": {
+  "activas_2026": {
+   "FC": 2082,
+   "HU": 17836
+  },
+  "total_2013": 10,
+  "serie": {
+   "2013": {
+    "AY": 1173,
+    "FC": 0,
+    "HN": 80,
+    "HU": 18973,
+    "HV": 455,
+    "LI": 10825,
+    "ME": 1324,
+    "PC": 525,
+    "SA": 1147,
+    "TA": 412,
+    "li": 1
+   },
+   "2014": {
+    "AY": 1552,
+    "FC": 0,
+    "HN": 95,
+    "HU": 18803,
+    "HV": 477,
+    "LI": 10577,
+    "ME": 1419,
+    "PC": 575,
+    "SA": 1072,
+    "TA": 393,
+    "li": 0
+   },
+   "2015": {
+    "AY": 2120,
+    "FC": 0,
+    "HN": 110,
+    "HU": 19686,
+    "HV": 576,
+    "LI": 10449,
+    "ME": 1613,
+    "PC": 724,
+    "SA": 1312,
+    "TA": 421,
+    "li": 0
+   },
+   "2016": {
+    "AY": 2023,
+    "FC": 1,
+    "HN": 89,
+    "HU": 19201,
+    "HV": 517,
+    "LI": 8836,
+    "ME": 1585,
+    "PC": 649,
+    "SA": 1423,
+    "TA": 345,
+    "li": 0
+   },
+   "2017": {
+    "AY": 1424,
+    "FC": 0,
+    "HN": 70,
+    "HU": 19457,
+    "HV": 352,
+    "LI": 6950,
+    "ME": 1731,
+    "PC": 455,
+    "SA": 1386,
+    "TA": 189,
+    "li": 0
+   },
+   "2018": {
+    "AY": 1020,
+    "FC": 0,
+    "HN": 56,
+    "HU": 18550,
+    "HV": 255,
+    "LI": 5427,
+    "ME": 1626,
+    "PC": 295,
+    "SA": 1225,
+    "TA": 129,
+    "li": 0
+   },
+   "2019": {
+    "AY": 0,
+    "FC": 1608,
+    "HN": 0,
+    "HU": 18357,
+    "HV": 0,
+    "LI": 4293,
+    "ME": 0,
+    "PC": 0,
+    "SA": 855,
+    "TA": 0,
+    "li": 0
+   },
+   "2020": {
+    "AY": 0,
+    "FC": 1252,
+    "HN": 0,
+    "HU": 15392,
+    "HV": 0,
+    "LI": 2408,
+    "ME": 0,
+    "PC": 0,
+    "SA": 502,
+    "TA": 0,
+    "li": 0
+   },
+   "2021": {
+    "AY": 0,
+    "FC": 1323,
+    "HN": 0,
+    "HU": 17104,
+    "HV": 0,
+    "LI": 1470,
+    "ME": 0,
+    "PC": 0,
+    "SA": 298,
+    "TA": 0,
+    "li": 0
+   },
+   "2022": {
+    "AY": 0,
+    "FC": 1377,
+    "HN": 0,
+    "HU": 17188,
+    "HV": 0,
+    "LI": 559,
+    "ME": 0,
+    "PC": 0,
+    "SA": 36,
+    "TA": 0,
+    "li": 0
+   },
+   "2023": {
+    "AY": 0,
+    "FC": 1400,
+    "HN": 0,
+    "HU": 17331,
+    "HV": 0,
+    "LI": 0,
+    "ME": 0,
+    "PC": 0,
+    "SA": 0,
+    "TA": 0,
+    "li": 0
+   },
+   "2024": {
+    "AY": 0,
+    "FC": 1527,
+    "HN": 0,
+    "HU": 16927,
+    "HV": 0,
+    "LI": 0,
+    "ME": 0,
+    "PC": 0,
+    "SA": 0,
+    "TA": 0,
+    "li": 0
+   },
+   "2025": {
+    "AY": 0,
+    "FC": 1892,
+    "HN": 0,
+    "HU": 17951,
+    "HV": 0,
+    "LI": 0,
+    "ME": 0,
+    "PC": 0,
+    "SA": 0,
+    "TA": 0,
+    "li": 0
+   },
+   "2026": {
+    "AY": 0,
+    "FC": 2082,
+    "HN": 0,
+    "HU": 17836,
+    "HV": 0,
+    "LI": 0,
+    "ME": 0,
+    "PC": 0,
+    "SA": 0,
+    "TA": 0,
+    "li": 0
+   }
+  }
+ },
+ "its": {
+  "r2": 0.9873,
+  "n": 28,
+  "durbin_watson": 2.907,
+  "breusch_godfrey_p": 0.0129,
+  "coef": {
+   "Constante": {
+    "b": 29490.9,
+    "ee_ols": 565.8,
+    "p_ols": 0.0,
+    "ee_hac": 289.6,
+    "p_hac": 0.0
+   },
+   "Tendencia previa": {
+    "b": 363.0,
+    "ee_ols": 186.9,
+    "p_ols": 0.0656,
+    "ee_hac": 88.2,
+    "p_hac": 0.0
+   },
+   "Nivel reestructuracion": {
+    "b": -599.2,
+    "ee_ols": 885.6,
+    "p_ols": 0.5061,
+    "ee_hac": 401.0,
+    "p_hac": 0.1351
+   },
+   "Tendencia reestructuracion": {
+    "b": -1727.4,
+    "ee_ols": 222.4,
+    "p_ols": 0.0,
+    "ee_hac": 105.2,
+    "p_hac": 0.0
+   },
+   "Efecto agudo COVID": {
+    "b": 1073.6,
+    "ee_ols": 725.7,
+    "p_ols": 0.1539,
+    "ee_hac": 429.4,
+    "p_hac": 0.0124
+   },
+   "Nivel post COVID": {
+    "b": -4082.8,
+    "ee_ols": 880.8,
+    "p_ols": 0.0001,
+    "ee_hac": 551.7,
+    "p_hac": 0.0
+   },
+   "Tendencia post COVID": {
+    "b": 1473.1,
+    "ee_ols": 141.4,
+    "p_ols": 0.0,
+    "ee_hac": 72.6,
+    "p_hac": 0.0
+   }
+  }
+ },
+ "quiebre": {
+  "2015-1": {
+   "tendencia": -1096.5,
+   "p": 0.0,
+   "r2": 0.988
+  },
+  "2015-2": {
+   "tendencia": -1674.3,
+   "p": 0.0,
+   "r2": 0.9863
+  },
+  "2016-1": {
+   "tendencia": -1727.4,
+   "p": 0.0,
+   "r2": 0.9873
+  },
+  "2016-2": {
+   "tendencia": -1662.8,
+   "p": 0.0,
+   "r2": 0.9871
+  },
+  "2017-1": {
+   "tendencia": -1575.9,
+   "p": 0.0,
+   "r2": 0.9838
+  },
+  "2018-1": {
+   "tendencia": -1440.4,
+   "p": 0.0,
+   "r2": 0.9752
+  },
+  "2020-1": {
+   "tendencia": 382.8,
+   "p": 0.0,
+   "r2": 0.9475
+  }
+ },
+ "covid_presencial": {
+  "2019": 18542,
+  "2020": 16395,
+  "2021": 18310,
+  "caida_2020_pct": -11.58,
+  "recuperacion_2021_pct": 98.75
+ }
+}

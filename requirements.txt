@@ -1,0 +1,14 @@
+# Versiones exactas con las que se produjeron los resultados del informe.
+# Generado desde el entorno de ejecución (noviembre de 2026).
+
+pandas==2.3.3
+numpy==2.5.3
+scikit-learn==1.9.1
+statsmodels==0.15.0
+lifelines==0.30.3
+shap==0.54.1
+matplotlib==3.11.2
+pyarrow==26.0.1
+openpyxl==3.1.5
+joblib==1.6.0
+scipy==1.18.1

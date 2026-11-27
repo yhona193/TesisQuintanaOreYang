@@ -1,0 +1,36 @@
+variable,bloque,descripcion,escala,n_validos,pct_ausentes,media,min,max
+w_aband,Académico,Asignaturas abandonadas acumuladas,Razón (conteo),45297,0.0,5.4014,0.0,22.0
+w_aprob,Académico,Asignaturas aprobadas acumuladas,Razón (conteo),45297,0.0,9.1852,0.0,37.0
+w_continuidad,Académico,1 si cursó los dos periodos de la ventana,Dicotómica,45297,0.0,0.7135,0.0,1.0
+w_cred,Académico,Créditos aprobados acumulados en la ventana,Razón,45297,0.0,19.681,0.0,102.0
+w_desap,Académico,Asignaturas desaprobadas acumuladas,Razón (conteo),45297,0.0,0.785,0.0,14.0
+w_desap_x_per,Académico,Asignaturas desaprobadas por periodo,Razón,45297,0.0,0.4886,0.0,8.0
+w_matric,Académico,Asignaturas matriculadas acumuladas,Razón (conteo),45297,0.0,15.6187,1.0,64.0
+w_nivel,Académico,Nivel curricular máximo alcanzado en la ventana,Razón,45297,0.0,1.6893,1.0,10.0
+w_per_obs,Académico,Periodos efectivamente cursados dentro de la ventana,Razón (1-2),45297,0.0,1.7135,1.0,2.0
+w_prom,Académico,Promedio ponderado medio de los periodos de la ventana,Razón 0-20,34303,24.27,15.4129,0.0001,20.0
+w_prom_min,Académico,Promedio más bajo observado en la ventana,Razón 0-20,34303,24.27,14.7661,0.0001,20.0
+w_res,Académico,Reservas de matrícula registradas en la ventana,Razón (conteo),45297,0.0,0.036,0.0,2.0
+w_tasa_aprob,Académico,Asignaturas aprobadas sobre matriculadas,Razón 0-1,45297,0.0,0.5251,0.0,1.0
+cohorte,Contexto,Año de ingreso del estudiante,Razón (2013-2018),45297,0.0,2015.1543,2013.0,2018.0
+mod_6,Contexto,Modalidad de estudio (código 6),Dicotómica,45297,0.0,0.2158,0.0,1.0
+mod_7,Contexto,Modalidad de estudio (código 7),Dicotómica,45297,0.0,0.1628,0.0,1.0
+sed_HN,Contexto,Sede de estudios: HN,Dicotómica,45297,0.0,0.0012,0.0,1.0
+sed_HU,Contexto,Sede de estudios: HU,Dicotómica,45297,0.0,0.5608,0.0,1.0
+sed_HV,Contexto,Sede de estudios: HV,Dicotómica,45297,0.0,0.0133,0.0,1.0
+sed_LI,Contexto,Sede de estudios: LI,Dicotómica,45297,0.0,0.2368,0.0,1.0
+sed_ME,Contexto,Sede de estudios: ME,Dicotómica,45297,0.0,0.0602,0.0,1.0
+sed_PC,Contexto,Sede de estudios: PC,Dicotómica,45297,0.0,0.0201,0.0,1.0
+sed_SA,Contexto,Sede de estudios: SA,Dicotómica,45297,0.0,0.0468,0.0,1.0
+sed_TA,Contexto,Sede de estudios: TA,Dicotómica,45297,0.0,0.0089,0.0,1.0
+Hog_ALQUILADA,Socioeconómico,Tenencia de vivienda: ALQUILADA,Dicotómica,45297,0.0,0.276,0.0,1.0
+Hog_ALQUILER-VENTA,Socioeconómico,Tenencia de vivienda: ALQUILER-VENTA,Dicotómica,45297,0.0,0.0064,0.0,1.0
+Hog_None,Socioeconómico,Tenencia de vivienda: None,Dicotómica,45297,0.0,0.1932,0.0,1.0
+Hog_OTROS,Socioeconómico,Tenencia de vivienda: OTROS,Dicotómica,45297,0.0,0.0447,0.0,1.0
+Hog_PROPIA,Socioeconómico,Tenencia de vivienda: PROPIA,Dicotómica,45297,0.0,0.408,0.0,1.0
+IngresoFamiliarSoles,Socioeconómico,Banda de ingreso mensual del hogar declarada al ingreso,Razón (S/),36544,19.32,1315.1523,100.0,9004.0
+Mat_MIXTO,Socioeconómico,Material predominante de la vivienda: MIXTO,Dicotómica,45297,0.0,0.0631,0.0,1.0
+Mat_NOBLE,Socioeconómico,Material predominante de la vivienda: NOBLE,Dicotómica,45297,0.0,0.3299,0.0,1.0
+Mat_None,Socioeconómico,Material predominante de la vivienda: None,Dicotómica,45297,0.0,0.1933,0.0,1.0
+Mat_OTROS,Socioeconómico,Material predominante de la vivienda: OTROS,Dicotómica,45297,0.0,0.3409,0.0,1.0
+Num_Contribuyentes,Socioeconómico,Número de personas que aportan al hogar,Razón (1-4),36544,19.32,2.2126,1.0,4.0

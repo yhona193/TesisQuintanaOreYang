@@ -1,0 +1,14 @@
+{
+ "ventana_periodos": 2,
+ "validacion_ingresante": {
+  "cruzados": 62844,
+  "coinciden": 62809,
+  "pct": 99.94
+ },
+ "ingresantes": 76994,
+ "poblacion_modelamiento": 45297,
+ "no_culminaron": 27915,
+ "tasa_no_culminacion": 61.63,
+ "con_ficha": 36544,
+ "sin_ficha": 8753
+}

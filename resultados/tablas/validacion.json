@@ -1,0 +1,64 @@
+{
+ "ficha": {
+  "sin_ficha": {
+   "n": 8753,
+   "no_culminan": 8204,
+   "tasa": 93.73
+  },
+  "con_ficha": {
+   "n": 36544,
+   "no_culminan": 19711,
+   "tasa": 53.94
+  },
+  "chi2": 4726.1,
+  "p": 0.0
+ },
+ "sesgo": {
+  "socio_poblacion_completa": 0.6814,
+  "socio_solo_con_ficha": 0.5896,
+  "academico_poblacion_completa": 0.8609,
+  "academico_solo_con_ficha": 0.8422
+ },
+ "ventanas": {
+  "1 periodo(s)": 0.8446,
+  "2 periodo(s)": 0.8925,
+  "3 periodo(s)": 0.9231,
+  "4 periodo(s)": 0.9439
+ },
+ "robustez": {
+  "academico_con_continuidad": 0.8609,
+  "academico_sin_continuidad": 0.8606,
+  "solo_continuidad": 0.7303
+ },
+ "temporal": {
+  "entrena": "2013-2016",
+  "prueba": "2017-2018",
+  "n_entrena": 34196,
+  "n_prueba": 11101,
+  "tasa_entrena": 60.62,
+  "tasa_prueba": 64.72,
+  "auc": 0.8767,
+  "exactitud": 78.8,
+  "sensibilidad": 77.76,
+  "precision": 88.1,
+  "f1": 82.61,
+  "auc_aleatoria": 0.8925
+ },
+ "shap": {
+  "w_per_obs": 2.4951,
+  "w_nivel": 0.425,
+  "w_matric": 0.2682,
+  "cohorte": 0.2551,
+  "w_desap": 0.2258,
+  "w_prom_min": 0.2246,
+  "IngresoFamiliarSoles": 0.1965,
+  "w_tasa_aprob": 0.1785,
+  "w_prom": 0.1464,
+  "sed_HU": 0.0954,
+  "w_cred": 0.0894,
+  "Mat_OTROS": 0.076,
+  "w_aband": 0.0755,
+  "Num_Contribuyentes": 0.0444,
+  "sed_LI": 0.0405
+ }
+}

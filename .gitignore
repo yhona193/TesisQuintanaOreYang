@@ -1,0 +1,13 @@
+# Datos personales: NUNCA deben versionarse (Ley N.° 29733)
+data/crudo/*
+!data/crudo/.gitkeep
+data/derivado/*
+!data/derivado/.gitkeep
+
+# Artefactos de ejecución
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
